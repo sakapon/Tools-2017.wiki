@@ -13,7 +13,8 @@ The simulation by this tool is a kind of cellular automaton.
 
 ### Usage
 Execute `EpidemicSimulator.exe`.  
-Set parameters on the right side, and click the ON/OFF toggle switch.
+Set parameters on the right side, and click the ON/OFF toggle switch.  
+You can vary several parameters in real time.
 
 ![EventLogPicker-CSV](https://github.com/sakapon/Tools-2017/blob/master/Images/EventLogPicker/EventLogPicker-CSV.png)
 
