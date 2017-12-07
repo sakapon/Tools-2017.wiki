@@ -1,12 +1,19 @@
-Epidemic Simulator is a command line tool to pick out event log entries from a Windows PC.
-By the app, a CSV file that follows the same format as exported by the Event Viewer will be created.
+Epidemic Simulator is a tool to simulate the SIR epidemic model described as follows:
+
+```
+S' = θR - βSI
+I' = βSI - γI
+R' = γI - θR
+```
+
+The simulation by this tool is a kind of cellular automaton.  
 
 ### Setup
 [Download the app](https://github.com/sakapon/Tools-2017/raw/master/Downloads/EpidemicSimulator-1.0.2.zip).
 
 ### Usage
-Just execute EpidemicSimulator.exe.  
-The name of the created CSV file has the computer name and the date.
+Execute EpidemicSimulator.exe.  
+Set parameters, and click the ON/OFF toggle switch.
 
 ![EventLogPicker-CSV](https://github.com/sakapon/Tools-2017/blob/master/Images/EventLogPicker/EventLogPicker-CSV.png)
 
