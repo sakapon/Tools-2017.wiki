@@ -12,8 +12,8 @@ The simulation by this tool is a kind of cellular automaton.
 [Download the app](https://github.com/sakapon/Tools-2017/raw/master/Downloads/EpidemicSimulator-1.0.2.zip).
 
 ### Usage
-Execute EpidemicSimulator.exe.  
-Set parameters, and click the ON/OFF toggle switch.
+Execute `EpidemicSimulator.exe`.  
+Set parameters on the right side, and click the ON/OFF toggle switch.
 
 ![EventLogPicker-CSV](https://github.com/sakapon/Tools-2017/blob/master/Images/EventLogPicker/EventLogPicker-CSV.png)
 
