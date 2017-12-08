@@ -33,7 +33,7 @@ Parameters:
 - Initial Settings
   - Width
   - Height
-  - SIR Ratio
+  - SIR Ratio of Population
 - Real-time Settings
   - Infection Rate
   - Recovery Rate
