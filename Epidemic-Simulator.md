@@ -31,15 +31,15 @@ You can vary some parameters in real time.
 
 Parameters:
 - Initial Settings
- - Width
- - Height
- - SIR Ratio
+  - Width
+  - Height
+  - SIR Ratio
 - Real-time Settings
- - Infection Rate
- - Recovery Rate
- - Deimmunization Rate
- - Looping Map: whether the disease propagate to the other side on the edge of the map
- - Interval (second): time interval between turns
+  - Infection Rate
+  - Recovery Rate
+  - Deimmunization Rate
+  - Looping Map: whether the disease propagate to the other side on the edge of the map
+  - Interval (second): time interval between turns
 
 ### System Requirements
 - .NET Framework 4.5
