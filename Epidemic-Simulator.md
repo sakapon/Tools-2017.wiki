@@ -9,9 +9,12 @@ R' = γI - θR
 where
 
 ```
-S(t): Susceptible people
-I(t): Infectious people
-R(t): Recovered people
+S(t): susceptible people
+I(t): infected people
+R(t): recovered people
+β: infection rate
+γ: recovery rate
+θ: deimmunization rate
 ```
 
 The simulation by this tool is a kind of cellular automaton.  
@@ -25,6 +28,18 @@ Set parameters on the right side, and click the ON/OFF toggle switch.
 You can vary some parameters in real time.
 
 ![EventLogPicker-CSV](https://github.com/sakapon/Tools-2017/blob/master/Images/EventLogPicker/EventLogPicker-CSV.png)
+
+Parameters:
+- Initial Settings
+ - Width
+ - Height
+ - SIR Ratio
+- Real-time Settings
+ - Infection Rate
+ - Recovery Rate
+ - Deimmunization Rate
+ - Looping Map: whether the disease propagate to the other side on the edge of the map
+ - Interval (second): time interval between turns
 
 ### System Requirements
 - .NET Framework 4.5
