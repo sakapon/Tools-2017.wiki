@@ -42,7 +42,7 @@ Parameters:
   - Looping Map: whether the disease propagate to the other side on the edge of the map
   - Interval (second): time interval between turns
 
-![Epidemic-Wave](https://github.com/sakapon/Tools-2017/blob/master/Images/EpidemicSimulator/Epidemic-Wave.gif)
+![Epidemic](https://github.com/sakapon/Tools-2017/blob/master/Images/EpidemicSimulator/Epidemic.png)
 
 ### System Requirements
 - .NET Framework 4.5
