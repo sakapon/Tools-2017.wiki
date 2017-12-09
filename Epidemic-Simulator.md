@@ -27,7 +27,8 @@ Execute `EpidemicSimulator.exe`.
 Set parameters on the right side, and click the ON/OFF toggle switch.  
 You can vary some parameters in real time.
 
-![EventLogPicker-CSV](https://github.com/sakapon/Tools-2017/blob/master/Images/EventLogPicker/EventLogPicker-CSV.png)
+![Epidemic-Parameters](https://github.com/sakapon/Tools-2017/blob/master/Images/EpidemicSimulator/Epidemic-Parameters.gif)  
+![Epidemic-Wave](https://github.com/sakapon/Tools-2017/blob/master/Images/EpidemicSimulator/Epidemic-Wave.gif)
 
 Parameters:
 - Initial Settings
@@ -40,6 +41,8 @@ Parameters:
   - Deimmunization Rate
   - Looping Map: whether the disease propagate to the other side on the edge of the map
   - Interval (second): time interval between turns
+
+![Epidemic-Wave](https://github.com/sakapon/Tools-2017/blob/master/Images/EpidemicSimulator/Epidemic-Wave.gif)
 
 ### System Requirements
 - .NET Framework 4.5
